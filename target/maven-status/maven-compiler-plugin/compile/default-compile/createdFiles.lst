@@ -1,0 +1,8 @@
+com/gamblingclient/app/App.class
+com/gamblingclient/strategy/AutomaticClientStrategy.class
+com/gamblingclient/config/AppConfig.class
+com/gamblingclient/strategy/ClientStrategy.class
+com/gamblingclient/controller/ClientController.class
+com/gamblingclient/service/ConnectionService.class
+com/gamblingclient/cli/ClientCLI.class
+com/gamblingclient/strategy/ManualClientStrategy.class

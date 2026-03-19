@@ -1,0 +1,8 @@
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/app/App.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/cli/ClientCLI.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/config/AppConfig.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/controller/ClientController.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/service/ConnectionService.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/strategy/AutomaticClientStrategy.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/strategy/ClientStrategy.java
+/home/matador1081/semestre6/networkSystem/CientForGanblingSystem/my-ClientForGamblingSystem/src/main/java/com/gamblingclient/strategy/ManualClientStrategy.java
